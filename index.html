@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Tambahkan style untuk teks error */
+        #result.error {
+            color: #e74c3c; /* Warna merah untuk teks error */
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h1>Kalkulator Sederhana</h1>
+        
+        <div class="input-group">
+            <label for="firstNumber">Angka Pertama:</label>
+            <input type="number" id="firstNumber" placeholder="Masukkan angka pertama">
+        </div>
+        
+        <div class="input-group">
+            <label for="secondNumber">Angka Kedua:</label>
+            <input type="number" id="secondNumber" placeholder="Masukkan angka kedua">
+        </div>
+        
+        <div class="input-group">
+            <div class="operations">
+                <button class="operation-btn" data-op="+">+</button>
+                <button class="operation-btn" data-op="-">-</button>
+                <button class="operation-btn" data-op="*">×</button>
+                <button class="operation-btn" data-op="/">÷</button>
+            </div>
+        </div>
+        
+        <div class="result">
+            <label>Hasil:</label>
+            <div id="result">0</div>
+        </div>
+    </div>
+
+<script src="script.js"></script></body>
+</html>

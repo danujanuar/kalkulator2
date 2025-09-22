@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.calculator {
+    width: 320px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+.operations {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.operation-btn {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #0026ff; /* Border biru */
+    border-radius: 3px;
+    background-color: #0026ff; /* Background biru */
+    color: white; /* Teks putih */
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.operation-btn:hover {
+    background-color: #001dcc; /* Biru lebih gelap saat hover */
+    border-color: #001dcc;
+}
+
+.operation-btn.active {
+    background-color: #001dcc; /* Biru lebih gelap untuk tombol aktif */
+    border-color: #001dcc; /* Border lebih gelap untuk tombol aktif */
+    box-shadow: 0 0 5px rgba(0, 38, 255, 0.5); /* Efek bayangan untuk tombol aktif */
+}
+
+.result {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.result label {
+    margin-bottom: 5px;
+    display: block;
+}
+
+#result {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    padding: 8px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 3px;
+    margin-top: 5px;
+}
+
+/* Tambahkan aturan untuk teks error */
+#result.error-text {
+    color: #e74c3c; /* Warna merah untuk teks error */
+}
